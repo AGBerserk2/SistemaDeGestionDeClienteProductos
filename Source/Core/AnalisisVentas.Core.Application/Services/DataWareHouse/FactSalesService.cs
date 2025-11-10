@@ -1,0 +1,15 @@
+using AnalisisVentas.Core.Application.Dto.DataWareHouse;
+using AnalisisVentas.Core.Application.Interfaces.DataWareHouse;
+using AnalisisVentas.Core.Domain.Entities.DataWareHouse;
+using AnalisisVentas.Core.Domain.Interfaces;
+using AutoMapper;
+
+namespace AnalisisVentas.Core.Application.Services.DataWareHouse
+{
+    public class FactSalesService : GenericService<FactSales, FactSalesDto>, IFactSalesService
+    {
+        public FactSalesService(IGenericRepository<FactSales> repository, IMapper mapper) : base(repository, mapper)
+        {
+        }
+    }
+}

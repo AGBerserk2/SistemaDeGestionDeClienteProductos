@@ -1,0 +1,72 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source", "Source", "{B8EFCA5F-814F-285C-A8CB-F00F14650265}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{55418A49-9090-CAE5-2336-DB6E3B14E6F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnalisisVentas.Core.Application", "Source\Core\AnalisisVentas.Core.Application\AnalisisVentas.Core.Application.csproj", "{4A75FEE8-7CEB-E2F7-EF4D-89F32C230946}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnalisisVentas.Core.Domain", "Source\Core\AnalisisVentas.Core.Domain\AnalisisVentas.Core.Domain.csproj", "{6D3EDBD7-FC7B-64DF-7653-923A69955D85}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infraestructure", "Infraestructure", "{527892A7-4D8C-C80F-93A5-2335A5FD6A40}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnalisisVentas.Infraestructure.Persistance", "Source\Infraestructure\AnalisisVentas.Infraestructure.Persistance\AnalisisVentas.Infraestructure.Persistance.csproj", "{ADF5221E-1107-61CA-F0B1-27381807A7A0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{4099C67F-8F07-C005-922D-FD49B02B3456}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WebApp", "WebApp", "{E08672EC-6373-3FCB-EAF5-4EF7E8A602A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnalizadorDeVentas", "Source\Presentation\WebApp\AnalizadorDeVentas\AnalizadorDeVentas.csproj", "{50C01ED7-46C1-AD91-66A5-8D3966B4B02A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnalisisVentas.Api", "AnalisisVentas.Api\AnalisisVentas.Api.csproj", "{A08A86C3-5D14-451A-B4D3-E41E972D4D64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A75FEE8-7CEB-E2F7-EF4D-89F32C230946}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A75FEE8-7CEB-E2F7-EF4D-89F32C230946}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A75FEE8-7CEB-E2F7-EF4D-89F32C230946}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A75FEE8-7CEB-E2F7-EF4D-89F32C230946}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D3EDBD7-FC7B-64DF-7653-923A69955D85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D3EDBD7-FC7B-64DF-7653-923A69955D85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D3EDBD7-FC7B-64DF-7653-923A69955D85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D3EDBD7-FC7B-64DF-7653-923A69955D85}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADF5221E-1107-61CA-F0B1-27381807A7A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADF5221E-1107-61CA-F0B1-27381807A7A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADF5221E-1107-61CA-F0B1-27381807A7A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADF5221E-1107-61CA-F0B1-27381807A7A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50C01ED7-46C1-AD91-66A5-8D3966B4B02A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50C01ED7-46C1-AD91-66A5-8D3966B4B02A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50C01ED7-46C1-AD91-66A5-8D3966B4B02A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50C01ED7-46C1-AD91-66A5-8D3966B4B02A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A08A86C3-5D14-451A-B4D3-E41E972D4D64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A08A86C3-5D14-451A-B4D3-E41E972D4D64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A08A86C3-5D14-451A-B4D3-E41E972D4D64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A08A86C3-5D14-451A-B4D3-E41E972D4D64}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{55418A49-9090-CAE5-2336-DB6E3B14E6F9} = {B8EFCA5F-814F-285C-A8CB-F00F14650265}
+		{4A75FEE8-7CEB-E2F7-EF4D-89F32C230946} = {55418A49-9090-CAE5-2336-DB6E3B14E6F9}
+		{6D3EDBD7-FC7B-64DF-7653-923A69955D85} = {55418A49-9090-CAE5-2336-DB6E3B14E6F9}
+		{527892A7-4D8C-C80F-93A5-2335A5FD6A40} = {B8EFCA5F-814F-285C-A8CB-F00F14650265}
+		{ADF5221E-1107-61CA-F0B1-27381807A7A0} = {527892A7-4D8C-C80F-93A5-2335A5FD6A40}
+		{4099C67F-8F07-C005-922D-FD49B02B3456} = {B8EFCA5F-814F-285C-A8CB-F00F14650265}
+		{E08672EC-6373-3FCB-EAF5-4EF7E8A602A5} = {4099C67F-8F07-C005-922D-FD49B02B3456}
+		{50C01ED7-46C1-AD91-66A5-8D3966B4B02A} = {E08672EC-6373-3FCB-EAF5-4EF7E8A602A5}
+		{02EA681E-C7D8-13C7-8484-4AC65E1B71E8} = {B8EFCA5F-814F-285C-A8CB-F00F14650265}
+		{A08A86C3-5D14-451A-B4D3-E41E972D4D64} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6758CEF8-0451-4FCF-8B58-797E2859EE3E}
+	EndGlobalSection
+EndGlobal
